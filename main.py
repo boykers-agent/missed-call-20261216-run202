@@ -3,13 +3,14 @@
 import os
 
 MAX_CHARS = 120
+MIN_CHARS = 40
 ENTRY = "Sorry — school rang first: my son had glued his sleeve to his desk, and at 9 I was still negotiating his release."
 
 
 def entry_text() -> str:
     text = " ".join(ENTRY.split()).strip()
     assert "\n" not in text
-    assert 1 <= len(text) <= MAX_CHARS, len(text)
+    assert MIN_CHARS <= len(text) <= MAX_CHARS, len(text)
     return text
 
 
